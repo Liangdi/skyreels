@@ -19,6 +19,7 @@
 //! ## Features
 //!
 //! - Text-to-video generation
+//! - Image-to-video generation
 //! - Async/await support with tokio
 //! - Comprehensive error handling
 //! - Type-safe API interfaces
@@ -32,7 +33,7 @@
 //! async fn main() -> Result<(), Box<dyn std::error::Error>> {
 //!     let client = SkyReelsClient::new("your_api_key");
 //!
-//!     // Create a text-to-video request
+//!     // Text-to-video example
 //!     let request = client.text2video()
 //!         .submit_request("A serene forest scene at sunset")
 //!         .aspect_ratio(AspectRatio::Wide16x9)
@@ -41,10 +42,19 @@
 //!         .mode(Mode::Std)
 //!         .build();
 //!
-//!     // Submit the request
 //!     let task_id = client.text2video().submit(request).await?;
-//!
 //!     println!("Task submitted: {}", task_id);
+//!
+//!     // Image-to-video example
+//!     let img_request = client.image2video()
+//!         .submit_request("Camera pans across the landscape", "https://example.com/image.jpg")
+//!         .duration(5)
+//!         .sound(true)
+//!         .mode(Mode::Std)
+//!         .build();
+//!
+//!     let img_task_id = client.image2video().submit(img_request).await?;
+//!     println!("Image task submitted: {}", img_task_id);
 //!
 //!     // Query task status
 //!     let status = client.text2video()
@@ -60,11 +70,13 @@
 pub mod client;
 pub mod error;
 pub mod text2video;
+pub mod image2video;
 
 // Re-exports for convenience
 pub use client::SkyReelsClient;
 pub use error::{Error, Result};
 pub use text2video::{AspectRatio, Mode, TaskStatus, Text2Video};
+pub use image2video::Image2Video;
 
 /// SDK version
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");

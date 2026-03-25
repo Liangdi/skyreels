@@ -13,6 +13,7 @@
 // limitations under the License.
 
 use crate::text2video::Text2Video;
+use crate::image2video::Image2Video;
 use std::sync::Arc;
 use tokio::sync::RwLock;
 
@@ -168,6 +169,34 @@ impl SkyReelsClient {
     /// ```
     pub fn text2video(&self) -> Text2Video<'_> {
         Text2Video::new(self)
+    }
+
+    /// Access the image-to-video API
+    ///
+    /// # Example
+    ///
+    /// ```rust,no_run
+    /// # use skyreels_sdk::SkyReelsClient;
+    /// # #[tokio::main]
+    /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    /// let client = SkyReelsClient::new("your_api_key");
+    ///
+    /// // Submit a task
+    /// let request = client.image2video()
+    ///     .submit_request("Camera zooms in", "https://example.com/image.jpg")
+    ///     .build();
+    ///
+    /// let task_id = client.image2video().submit(request).await?;
+    ///
+    /// // Query task status
+    /// let status = client.image2video()
+    ///     .get_task(&task_id)
+    ///     .await?;
+    /// # Ok(())
+    /// # }
+    /// ```
+    pub fn image2video(&self) -> Image2Video<'_> {
+        Image2Video::new(self)
     }
 
     /// Get SDK version
