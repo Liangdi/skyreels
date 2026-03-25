@@ -14,6 +14,7 @@
 
 use crate::text2video::Text2Video;
 use crate::image2video::Image2Video;
+use crate::omni::Omni;
 use std::sync::Arc;
 use tokio::sync::RwLock;
 
@@ -197,6 +198,53 @@ impl SkyReelsClient {
     /// ```
     pub fn image2video(&self) -> Image2Video<'_> {
         Image2Video::new(self)
+    }
+
+    /// Access the omni video API
+    ///
+    /// The omni API provides comprehensive video generation capabilities with support for:
+    /// - Keyframe video generation
+    /// - Subject reference
+    /// - Video motion reference
+    /// - Video editing (subject/background replacement, object removal/insertion, etc.)
+    ///
+    /// # Example
+    ///
+    /// ```rust,no_run
+    /// # use skyreels_sdk::{SkyReelsClient, ReferenceImageType, ReferenceVideoType, Mode};
+    /// # #[tokio::main]
+    /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    /// let client = SkyReelsClient::new("your_api_key");
+    ///
+    /// // Submit a keyframe video generation task
+    /// let request = client.omni()
+    ///     .submit_request("The King @image1 searches for a destination @image2")
+    ///     .add_reference_image(
+    ///         "@image1",
+    ///         ReferenceImageType::Keyframe,
+    ///         vec!["https://example.com/frame1.jpg".to_string()],
+    ///         Some(0)
+    ///     )
+    ///     .add_reference_image(
+    ///         "@image2",
+    ///         ReferenceImageType::Keyframe,
+    ///         vec!["https://example.com/frame2.jpg".to_string()],
+    ///         Some(3)
+    ///     )
+    ///     .duration(5)
+    ///     .build();
+    ///
+    /// let task_id = client.omni().submit(request).await?;
+    ///
+    /// // Query task status
+    /// let status = client.omni()
+    ///     .get_task(&task_id)
+    ///     .await?;
+    /// # Ok(())
+    /// # }
+    /// ```
+    pub fn omni(&self) -> Omni<'_> {
+        Omni::new(self)
     }
 
     /// Get SDK version

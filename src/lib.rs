@@ -20,6 +20,7 @@
 //!
 //! - Text-to-video generation
 //! - Image-to-video generation
+//! - Omni video generation with multiple reference types
 //! - Async/await support with tokio
 //! - Comprehensive error handling
 //! - Type-safe API interfaces
@@ -71,12 +72,14 @@ pub mod client;
 pub mod error;
 pub mod text2video;
 pub mod image2video;
+pub mod omni;
 
 // Re-exports for convenience
 pub use client::SkyReelsClient;
 pub use error::{Error, Result};
 pub use text2video::{AspectRatio, Mode, TaskStatus, Text2Video};
 pub use image2video::Image2Video;
+pub use omni::{Omni, ReferenceImage, ReferenceImageType, ReferenceVideo, ReferenceVideoType};
 
 /// SDK version
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
