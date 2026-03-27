@@ -1,7 +1,13 @@
 [package]
 name = "skyreels"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+authors = ["Liangdi <wu@liangdi.me>"]
+description = "Rust SDK for SkyReels API"
+repository = "https://github.com/Liangdi/skyreels"
+license = "MIT"
+keywords = ["skyreels", "video", "api"]
+categories = ["api-bindings"]
 
 [dependencies]
 anyhow = "1.0.102"
