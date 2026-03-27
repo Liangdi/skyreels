@@ -28,7 +28,7 @@
 //! ## Quick Start
 //!
 //! ```rust,no_run
-//! use skyreels_sdk::{AspectRatio, Mode, SkyReelsClient};
+//! use skyreels::{AspectRatio, Mode, SkyReelsClient};
 //!
 //! #[tokio::main]
 //! async fn main() -> Result<(), Box<dyn std::error::Error>> {

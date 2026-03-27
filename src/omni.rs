@@ -26,7 +26,7 @@ use serde::Serialize;
 /// # Example
 ///
 /// ```rust,no_run
-/// use skyreels_sdk::{SkyReelsClient, Mode, ReferenceImageType, ReferenceVideoType};
+/// use skyreels::{SkyReelsClient, Mode, ReferenceImageType, ReferenceVideoType};
 ///
 /// # #[tokio::main]
 /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -368,7 +368,7 @@ impl<'a> Omni<'a> {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::{SkyReelsClient, ReferenceImageType, ReferenceVideoType, Mode};
+    /// # use skyreels::{SkyReelsClient, ReferenceImageType, ReferenceVideoType, Mode};
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");
@@ -452,7 +452,7 @@ impl<'a> Omni<'a> {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::SkyReelsClient;
+    /// # use skyreels::SkyReelsClient;
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");
@@ -523,7 +523,7 @@ impl<'a> Omni<'a> {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::{SkyReelsClient, ReferenceImageType, Mode};
+    /// # use skyreels::{SkyReelsClient, ReferenceImageType, Mode};
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");

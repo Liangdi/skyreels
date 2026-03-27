@@ -17,7 +17,7 @@
 //! This example demonstrates a complete workflow from task submission
 //! to downloading the generated video.
 
-use skyreels_sdk::{AspectRatio, Error, Mode, SkyReelsClient};
+use skyreels::{AspectRatio, Error, Mode, SkyReelsClient};
 use tracing::{error, info};
 
 #[tokio::main]

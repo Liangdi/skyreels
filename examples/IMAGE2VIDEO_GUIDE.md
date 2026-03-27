@@ -32,7 +32,7 @@ This guide demonstrates how to use the SkyReels SDK's image-to-video generation 
 ## Quick Example
 
 ```rust,no_run
-use skyreels_sdk::{Mode, SkyReelsClient};
+use skyreels::{Mode, SkyReelsClient};
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -140,10 +140,10 @@ match client.image2video().submit(request).await {
         eprintln!("Failed to submit task: {}", e);
         // Handle specific error types
         match e {
-            skyreels_sdk::Error::SubmissionFailed(msg) => {
+            skyreels::Error::SubmissionFailed(msg) => {
                 eprintln!("Submission failed: {}", msg);
             }
-            skyreels_sdk::Error::RateLimited => {
+            skyreels::Error::RateLimited => {
                 eprintln!("Rate limited, please retry later");
             }
             _ => {

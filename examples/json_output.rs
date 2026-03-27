@@ -19,7 +19,7 @@
 //! - 使用 to_json() 和 pretty_print() 方法格式化输出
 //! - 保存 JSON 响应到文件
 
-use skyreels_sdk::{SkyReelsClient, TaskStatus};
+use skyreels::{SkyReelsClient, TaskStatus};
 use tracing::{info, warn};
 
 #[tokio::main]

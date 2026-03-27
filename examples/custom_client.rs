@@ -17,7 +17,7 @@
 //! This example demonstrates how to configure and customize
 //! the SkyReels client for different use cases.
 
-use skyreels_sdk::SkyReelsClient;
+use skyreels::SkyReelsClient;
 use tracing::info;
 
 #[tokio::main]

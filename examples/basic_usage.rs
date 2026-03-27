@@ -21,7 +21,7 @@
 
 use std::task;
 
-use skyreels_sdk::{AspectRatio, Mode, SkyReelsClient, TaskStatus};
+use skyreels::{AspectRatio, Mode, SkyReelsClient, TaskStatus};
 use tracing::{info, warn};
 
 #[tokio::main]

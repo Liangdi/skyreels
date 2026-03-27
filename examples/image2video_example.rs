@@ -20,7 +20,7 @@
 //! - Query task status
 //! - Wait for task completion
 
-use skyreels_sdk::{Mode, SkyReelsClient, TaskStatus};
+use skyreels::{Mode, SkyReelsClient, TaskStatus};
 use tracing::{info, warn};
 
 #[tokio::main]

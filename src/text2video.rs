@@ -23,7 +23,7 @@ use serde::{Deserialize, Serialize};
 /// # Example
 ///
 /// ```rust,no_run
-/// use skyreels_sdk::{SkyReelsClient, AspectRatio, Mode};
+/// use skyreels::{SkyReelsClient, AspectRatio, Mode};
 ///
 /// # #[tokio::main]
 /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -410,7 +410,7 @@ impl<'a> Text2Video<'a> {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::SkyReelsClient;
+    /// # use skyreels::SkyReelsClient;
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");
@@ -481,7 +481,7 @@ impl<'a> Text2Video<'a> {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::SkyReelsClient;
+    /// # use skyreels::SkyReelsClient;
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");

@@ -25,7 +25,7 @@ use tokio::sync::RwLock;
 /// # Example
 ///
 /// ```rust,no_run
-/// use skyreels_sdk::SkyReelsClient;
+/// use skyreels::SkyReelsClient;
 ///
 /// #[tokio::main]
 /// async fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -62,7 +62,7 @@ impl SkyReelsClient {
     /// # Example
     ///
     /// ```rust,no_run
-    /// use skyreels_sdk::SkyReelsClient;
+    /// use skyreels::SkyReelsClient;
     ///
     /// let client = SkyReelsClient::new("your_api_key");
     /// ```
@@ -80,7 +80,7 @@ impl SkyReelsClient {
     /// # Example
     ///
     /// ```rust,no_run
-    /// use skyreels_sdk::SkyReelsClient;
+    /// use skyreels::SkyReelsClient;
     ///
     /// let client = SkyReelsClient::with_base_url(
     ///     "your_api_key",
@@ -149,7 +149,7 @@ impl SkyReelsClient {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::SkyReelsClient;
+    /// # use skyreels::SkyReelsClient;
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");
@@ -177,7 +177,7 @@ impl SkyReelsClient {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::SkyReelsClient;
+    /// # use skyreels::SkyReelsClient;
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");
@@ -211,7 +211,7 @@ impl SkyReelsClient {
     /// # Example
     ///
     /// ```rust,no_run
-    /// # use skyreels_sdk::{SkyReelsClient, ReferenceImageType, ReferenceVideoType, Mode};
+    /// # use skyreels::{SkyReelsClient, ReferenceImageType, ReferenceVideoType, Mode};
     /// # #[tokio::main]
     /// # async fn main() -> Result<(), Box<dyn std::error::Error>> {
     /// let client = SkyReelsClient::new("your_api_key");

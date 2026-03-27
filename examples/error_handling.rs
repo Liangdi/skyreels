@@ -17,7 +17,7 @@
 //! This example demonstrates various error handling scenarios
 //! and best practices for using the SDK.
 
-use skyreels_sdk::{Error, SkyReelsClient};
+use skyreels::{Error, SkyReelsClient};
 use tracing::{error, info, warn};
 
 #[tokio::main]
